@@ -1,0 +1,13 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "eonvex.autodeco",
+	"name": "AutoDeco",
+	"version": "v1.0.0",
+	"developer": "EonVex",
+	"description": "Automatically decorates layouts in the Geometry Dash editor. Adds a button right under the delete (trashcan) icon—no key or activation required."
+}
